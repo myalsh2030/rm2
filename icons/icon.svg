@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="110" fill="#0b1220"/>
+  <g transform="translate(256 256)">
+    <!-- حلقة الغلاف -->
+    <circle r="174" fill="none" stroke="#0d9488" stroke-width="20"/>
+    <!-- ست ريش دوارة: مروحة/ضاغط/توربين، عائلة واحدة من الآلات الدوارة -->
+    <g fill="#2dd4bf">
+      <path id="b" d="M 30 0 Q 90 -18 133 -62 Q 118 -8 96 34 Q 60 28 30 0 Z"/>
+      <use href="#b" transform="rotate(60)"/>
+      <use href="#b" transform="rotate(120)"/>
+      <use href="#b" transform="rotate(180)"/>
+      <use href="#b" transform="rotate(240)"/>
+      <use href="#b" transform="rotate(300)"/>
+    </g>
+    <!-- محور الدوران -->
+    <circle r="46" fill="#fbbf24"/>
+    <circle r="20" fill="#0b1220"/>
+  </g>
+</svg>
