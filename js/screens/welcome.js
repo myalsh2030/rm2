@@ -36,7 +36,7 @@ export function renderWelcome(app) {
 
   app.append(
     el('div', { class: 'ob-wrap' },
-      el('div', { class: 'ob-emoji' }, COURSE.emoji || '📘'),
+      el('div', { class: 'ob-emoji' }, `${COURSE.emoji || '📘'}⚙️`),
       el('h1', { class: 'ob-title' }, COURSE.title),
       el('p', { class: 'ob-sub' },
         `${COURSE.tagline || ''}${COURSE.audience ? ` — لـ${COURSE.audience}` : ''}. `,

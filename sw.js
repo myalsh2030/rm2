@@ -1,5 +1,5 @@
 ﻿// عامل الخدمة: كاش كامل للعمل دون اتصال
-const CACHE_VERSION = 'rm2-v1';
+const CACHE_VERSION = 'rm2-v2';
 
 const ASSETS = [
   './',
